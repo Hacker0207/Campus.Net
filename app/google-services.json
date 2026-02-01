@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56027406012",
+    "project_id": "campus-net-6002d",
+    "storage_bucket": "campus-net-6002d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56027406012:android:4458b1f7796fd84253fab9",
+        "android_client_info": {
+          "package_name": "com.example.campusnet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCApGIVaEPl_4UMXwlkB4SrkEozXYJnWys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
